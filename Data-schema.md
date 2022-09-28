@@ -31,13 +31,13 @@ section: Package management
 
 commands:
     - name: dnf
-    description: Update the system
-    example: dnf upgrade
-    filters: [rpm]
+      description: Update the system
+      example: dnf upgrade
+      filters: [rpm]
     - name: pacman
-    description: Update the system
-    example: pacman -Syu
-    filters: [pacman]
+      description: Update the system
+      example: pacman -Syu
+      filters: [pacman]
 ```
 
 ### Schema
